@@ -7,6 +7,7 @@ We study how a single-turn request and candidate tools map to correct function c
 - [Research design](docs/design.md): four papers, two baselines, and two extensions.
 - [Data](docs/data.md): source, splits, corpus profile, quality checks, and reproduction.
 - [Scoring](scoring.md): metrics, matching rules, prediction format, and usage.
+- [Tool ranking](docs/tool-ranking.md): Extension 1 ranker, filters, ranking metrics, and results.
 
 Documentation and code comments use English. Source data stays unchanged.
 
@@ -34,6 +35,7 @@ The scoring example deliberately returns 0.25; it is a demonstration, not a mode
 |---|---|
 | `docs/` | Design and consolidated data documentation |
 | `score.py`, `task_types.py` | Scoring and offline task classification |
+| `rank_tools.py` | Candidate-tool ranking and filtering (Extension 1) |
 | `scripts/` | Preparation, auditing, and shared data utilities |
 | `data/xlam_full_v1/` | Local splits, metadata, and manifest; ignored by Git |
 | `analysis/` | Detailed JSON statistics and split provenance |
